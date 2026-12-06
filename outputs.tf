@@ -12,3 +12,9 @@ output "private_subnets" {
   description = "Private subnets: name => subnet ID"
   value       = { for name, s in var.subnets : name => aws_subnet.this[name].id if !s.public }
 }
+
+output "vpc_cidr" {
+  description = "The VPC's address range"
+  value       = aws_vpc.main.cidr_block
+}
+
