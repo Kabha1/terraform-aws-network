@@ -104,3 +104,10 @@ terraform apply
 | [main.tf](main.tf) | VPC, subnets, internet gateway, route tables and associations |
 | [variables.tf](variables.tf) | Inputs and their validation rules |
 | [outputs.tf](outputs.tf) | Values other configurations can use |
+
+## Author
+
+Mohammed Kabha
+
+- GitHub: <https://github.com/Kabha1>
+- LinkedIn: <https://www.linkedin.com/in/muhammad-kabha-7b0a19421>
